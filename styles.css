@@ -1,0 +1,22 @@
+html, body {
+    height: 100%; margin: 0; overflow: hidden; background: black;
+    -webkit-text-size-adjust: none; text-size-adjust: none;
+}
+.telao-container {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    width: 100%; overflow: hidden;
+}
+.marquee-content {
+    display: flex; width: fit-content;
+    animation: scroll 20s linear infinite;
+}
+.marquee-content span {
+    white-space: nowrap; font-size: 12vw; font-weight: bold;
+    color: red;
+    text-shadow: 0 0 5px red, 0 0 10px red, 0 0 20px red;
+    padding-right: 10vw;
+}
+@keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
